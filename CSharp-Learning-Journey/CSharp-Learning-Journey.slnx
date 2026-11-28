@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/01-Basics/">
+    <Project Path="../01-Basics/01-ProjectSetup/01-ProjectSetup.csproj" />
+  </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
