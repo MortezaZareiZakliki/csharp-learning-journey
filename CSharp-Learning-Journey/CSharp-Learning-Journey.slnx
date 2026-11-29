@@ -5,5 +5,8 @@
     <Project Path="../01-Basics/03-Operators/03-Operators.csproj" />
     <Project Path="../01-Basics/04-Conditions/04-Conditions.csproj" Id="91ed814a-2211-4793-b248-c0b168531f5a" />
   </Folder>
+  <Folder Name="/02-LoopsAndCollections/">
+    <Project Path="../02-LoopsAndCollections/01-ForAndForeach/01-ForAndForeach.csproj" Id="ef66a332-7ec2-4630-8710-a603eff4f668" />
+  </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
