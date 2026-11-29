@@ -3,6 +3,7 @@
     <Project Path="../01-Basics/01-ProjectSetup/01-ProjectSetup.csproj" />
     <Project Path="../01-Basics/02-VariablesAndTypes/02-VariablesAndTypes.csproj" />
     <Project Path="../01-Basics/03-Operators/03-Operators.csproj" />
+    <Project Path="../01-Basics/04-Conditions/04-Conditions.csproj" Id="91ed814a-2211-4793-b248-c0b168531f5a" />
   </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
