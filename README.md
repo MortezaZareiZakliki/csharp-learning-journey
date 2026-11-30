@@ -2,7 +2,7 @@
 
 # C# Learning Journey
 
-**مسیر ساخت‌یافته‌ی یادگیری C# و انتقال مهارت از PHP/Laravel به .NET.**
+**مسیر ساخت یافته ی یادگیری C# با مثال های صنعتی.**
 
 [![C#](https://img.shields.io/badge/language-C%23-blue?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -14,11 +14,20 @@
 </div>
 
 
-## نقشه‌ی راه
+## نقشه ی راه
 
 | مبحث | وضعیت |
 | :--- | :--- |
-| 01-Basics | 🚧 در حال انجام |
+| 01-Basics | ✅ تکمیل شده |
+| 02-LoopsAndCollections | ✅ تکمیل شده |
+| 03-StringsAndNumbers | 🚧 در حال انجام |
+| 04-OOP | ⬜ |
+| 05-MethodsAndErrors | ⬜ |
 
 ## ساختار
-هر پوشه یک Solution Folder و هر زیر پوشه یک Console App مستقل است.
+
+هر پوشه یک Solution Folder و هر زیرپوشه یک Console App مستقل است.
+
+## هدف
+
+یادگیری ساخت یافته ی C# از مبانی تا شی گرایی، با تمرکز بر مثال های واقعی صنعتی (خط تولید، کنترل کیفیت، مدیریت موجودی).
