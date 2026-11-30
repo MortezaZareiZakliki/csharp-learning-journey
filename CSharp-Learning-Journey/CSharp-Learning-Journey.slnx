@@ -18,6 +18,7 @@
   </Folder>
   <Folder Name="/04-OOP/">
     <Project Path="../04-OOP/01-ClassesAndProperties/01-ClassesAndProperties.csproj" Id="518fa7d3-8a82-463d-8ecd-e780d850a2c2" />
+    <Project Path="../04-OOP/02-Inheritance/02-Inheritance.csproj" Id="48e82340-a00c-4428-8dc7-16d4593ce08c" />
   </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
