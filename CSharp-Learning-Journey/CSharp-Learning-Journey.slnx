@@ -7,6 +7,7 @@
   </Folder>
   <Folder Name="/02-LoopsAndCollections/">
     <Project Path="../02-LoopsAndCollections/01-ForAndForeach/01-ForAndForeach.csproj" Id="ef66a332-7ec2-4630-8710-a603eff4f668" />
+    <Project Path="../02-LoopsAndCollections/02-While/02-While.csproj" Id="2471c410-d300-4eb5-a56b-1c1707beacb0" />
   </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
