@@ -12,6 +12,7 @@
     <Project Path="../02-LoopsAndCollections/04-Arrays/04-Arrays.csproj" Id="105b43d4-dfea-47c4-949f-d2ec28c8b4ce" />
   </Folder>
   <Folder Name="/03-StringsAndNumbers/">
+    <Project Path="../03-StringAndNumbers/02-StringBuilder/02-StringBuilder.csproj" Id="8e3f3196-db7d-447f-af6a-891798f568c7" />
     <Project Path="../03-StringsAndNumbers/01-StringOperations/01-StringOperations.csproj" Id="938aa143-cedb-4a4d-b2c2-f1f81e0ad8be" />
   </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
