@@ -16,5 +16,8 @@
     <Project Path="../03-StringsAndNumbers/01-StringOperations/01-StringOperations.csproj" Id="938aa143-cedb-4a4d-b2c2-f1f81e0ad8be" />
     <Project Path="../03-StringsAndNumbers/03-NumberFormatting/03-NumberFormatting.csproj" Id="3e35f5c1-8f22-4bee-93c2-693e1b0cee8e" />
   </Folder>
+  <Folder Name="/04-OOP/">
+    <Project Path="../04-OOP/01-ClassesAndProperties/01-ClassesAndProperties.csproj" Id="518fa7d3-8a82-463d-8ecd-e780d850a2c2" />
+  </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
