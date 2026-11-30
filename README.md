@@ -20,8 +20,8 @@
 | :--- | :--- |
 | 01-Basics | ✅ تکمیل شده |
 | 02-LoopsAndCollections | ✅ تکمیل شده |
-| 03-StringsAndNumbers | 🚧 در حال انجام |
-| 04-OOP | ⬜ |
+| 03-StringsAndNumbers | ✅ تکمیل شده |
+| 04-OOP | 🚧 در حال انجام |
 | 05-MethodsAndErrors | ⬜ |
 
 ## ساختار
