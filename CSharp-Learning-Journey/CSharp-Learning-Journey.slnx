@@ -24,6 +24,7 @@
   </Folder>
   <Folder Name="/05-MethodsAndErrors/">
     <Project Path="../05-MethodsAndErrors/01-Methods/01-Methods.csproj" Id="435cf0a3-1304-435c-845d-86b7ccd002d9" />
+    <Project Path="../05-MethodsAndErrors/02-TryCatch/02-TryCatch.csproj" Id="d4cbcbd7-d2b4-42a0-a631-556834ce7a94" />
   </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
