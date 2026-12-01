@@ -22,5 +22,8 @@
     <Project Path="../04-OOP/03-Polymorphism/03-Polymorphism.csproj" Id="3f8b7eac-3086-4465-b38c-934f4bce500e" />
     <Project Path="../04-OOP/04-Enums/04-Enums.csproj" Id="7c3bfa8a-1c31-4cd8-8fcd-d41b853ef586" />
   </Folder>
+  <Folder Name="/05-MethodsAndErrors/">
+    <Project Path="../05-MethodsAndErrors/01-Methods/01-Methods.csproj" Id="435cf0a3-1304-435c-845d-86b7ccd002d9" />
+  </Folder>
   <Project Path="CSharp-Learning-Journey.csproj" />
 </Solution>
